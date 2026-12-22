@@ -5,48 +5,54 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harbor &amp; Pine Coffee Roasters</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root { --ink:#1f2a24; --muted:#5b6b62; --bg:#f6f2ea; --card:#fffdf8; --accent:#b5562f; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:Inter, system-ui, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-  header { display:flex; justify-content:space-between; align-items:center; padding:28px 8vw; }
-  .logo { font-family:Fraunces, serif; font-size:24px; }
-  nav a { color:var(--ink); text-decoration:none; margin-left:32px; font-weight:500; }
-  .hero { display:grid; grid-template-columns:1.1fr 1fr; gap:6vw; align-items:center; padding:6vh 8vw 10vh; }
-  h1 { font-family:Fraunces, serif; font-size:clamp(40px,5vw,72px); line-height:1.05; margin-bottom:24px; }
-  .hero p { font-size:20px; color:var(--muted); max-width:520px; margin-bottom:36px; }
-  .btn { display:inline-block; background:var(--accent); color:#fff; padding:16px 30px; border-radius:999px; text-decoration:none; font-weight:500; }
-  .photo { aspect-ratio:4/5; border-radius:28px; background:
-      radial-gradient(circle at 30% 30%, #d9a066 0 12%, transparent 13%),
-      radial-gradient(circle at 62% 48%, #7a4a2b 0 18%, transparent 19%),
-      radial-gradient(circle at 40% 70%, #a4683f 0 10%, transparent 11%),
-      linear-gradient(160deg, #3d5a4a, #1f2a24); }
-  .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; padding:0 8vw 12vh; }
-  .card { background:var(--card); border-radius:20px; padding:32px; }
-  .card h3 { font-family:Fraunces, serif; font-size:24px; margin-bottom:8px; }
-  .card p { color:var(--muted); }
-  footer { padding:32px 8vw; color:var(--muted); border-top:1px solid #e2dccf; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="bar">Free shipping on beans over $40. Roasted every Monday, shipped the same week.</div>
 <header>
+  <nav><a href="#week">Coffee</a><a href="#roast">Roastery</a></nav>
   <div class="logo">Harbor &amp; Pine</div>
-  <nav><a href="#beans">Our beans</a><a href="#visit">Visit</a><a href="#contact">Contact</a></nav>
+  <nav class="right"><a href="#visit">Visit</a><a href="#visit">Contact</a></nav>
 </header>
+
 <section class="hero">
-  <div>
-    <h1>Small-batch coffee, roasted every Monday.</h1>
-    <p>We roast single-origin beans in small batches and ship them the same week. Fresh coffee, no subscriptions needed.</p>
-    <a class="btn" href="#beans">See this week's beans</a>
+  <div class="text">
+    <div class="label">Roastery and coffee bar</div>
+    <h1>Coffee roasted every Monday.</h1>
+    <p>Single-origin beans in small batches, roasted at our harbor roastery and poured at the bar next door.</p>
+    <a class="btn" href="#week">See this week's coffee</a>
   </div>
-  <div class="photo" role="img" aria-label="Coffee beans"></div>
+  <div class="photo"><img src="images/hero.jpg" alt="Cappuccino on a wooden table"></div>
 </section>
-<section class="cards" id="beans">
-  <div class="card"><h3>Ethiopia Guji</h3><p>Bright and floral, with notes of peach and jasmine.</p></div>
-  <div class="card"><h3>Colombia Huila</h3><p>Smooth and sweet, with caramel and red apple.</p></div>
-  <div class="card"><h3>Sumatra Mandheling</h3><p>Full body, dark chocolate and cedar.</p></div>
+
+<section class="week" id="week">
+  <div class="week-head">
+    <h2>This week at the bar</h2>
+    <a class="label" href="#week">Full menu</a>
+  </div>
+  <div class="items">
+    <div class="item"><div class="pic"><img src="images/espresso.jpg" alt="Espresso"></div>
+      <div class="row"><h3>Espresso</h3><span class="price">$3.50</span></div><p>Colombia Huila. Caramel, red apple.</p></div>
+    <div class="item"><div class="pic"><img src="images/americano.jpg" alt="Americano"></div>
+      <div class="row"><h3>Americano</h3><span class="price">$4.00</span></div><p>House blend, long and black.</p></div>
+    <div class="item"><div class="pic"><img src="images/cold-brew.jpg" alt="Cold brew"></div>
+      <div class="row"><h3>Cold Brew</h3><span class="price">$5.00</span></div><p>Sumatra, steeped for 18 hours.</p></div>
+    <div class="item"><div class="pic"><img src="images/tonic.jpg" alt="Espresso tonic"></div>
+      <div class="row"><h3>Espresso Tonic</h3><span class="price">$5.50</span></div><p>Ethiopia Guji over tonic and ice.</p></div>
+  </div>
 </section>
-<footer id="contact">&copy; 2027 Harbor &amp; Pine Coffee Roasters</footer>
+
+<section class="roast" id="roast">
+  <div class="label">The roastery</div>
+  <p>We roast on Mondays, rest the beans for three days, and ship on Thursday. Every bag has the roast date on the front.</p>
+</section>
+
+<footer id="visit">
+  <div><div class="label">Visit</div>12 Harbor Street<br>Open daily, 7am to 4pm</div>
+  <div><div class="label">Wholesale</div>Cafes and offices: ask at the bar.</div>
+  <div><div class="label">Harbor &amp; Pine</div>&copy; 2027 Harbor &amp; Pine Coffee Roasters</div>
+</footer>
+<script src="js/main.js"></script>
 </body>
 </html>
